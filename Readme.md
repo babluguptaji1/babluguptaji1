@@ -13,7 +13,7 @@
       alt="LinkedIn"
     />
   </a>
-  <a href="https://bsky.app/profile/bratteng.com">
+  <a href="https://bsky.app/profile/technicalasthavi.bsky.social">
     <img
       src="https://img.shields.io/badge/Bluesky-000?logo=bluesky&style=flat-square&logoColor=fff"
       alt="Bluesky"

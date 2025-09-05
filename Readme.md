@@ -1,7 +1,7 @@
 # Hi there 👋
 
 <div align="left">
-  <a href="https://twitter.com/omBratteng">
+  <a href="https://x.com/MrigendraKGupta">
     <img
       src="https://img.shields.io/badge/X%20(Twitter)-000?logo=x&style=flat-square&logoColor=fff"
       alt="X"

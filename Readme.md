@@ -7,7 +7,7 @@
       alt="X"
     />
   </a>
-  <a href="https://www.linkedin.com/in/ombratteng/">
+  <a href="https://www.linkedin.com/in/MrigendraKumarGupta/">
     <img
       src="https://img.shields.io/badge/LinkedIn-000?logo=linkedin&style=flat-square&logoColor=fff"
       alt="LinkedIn"
